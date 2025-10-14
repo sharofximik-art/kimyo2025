@@ -1,0 +1,23 @@
+# ODDIY TEST NAMUNASI
+1. Spirtlarning umumiy formulasi qanday? A) CnH2n+1OH B) CnH2nOH C) R-COH D) R-O-R
+
+# MOSLIKNI TOPISH TESTI NAMUNASI
+2. Moddalar va ularning sinflari orasidagi moslikni toping.
+1) C2H5OH  2) CH3COOH  3) HCHO
+a) aldegid  b) karbon kislota  c) spirt
+Javob: 1-c, 2-b, 3-a
+
+# OCHIQ TEST NAMUNASI
+3. 5.6 litr (n.sh.) etilenning massasini (g) toping.
+Javob: 7
+
+# YOZMA ISH NAMUNASI
+Mavzu: Organik kimyo
+Topshiriq: Massasi 9,2 g bo'lgan etil spirti to'liq yondirilganda hosil bo'lgan karbonat angidridning hajmini (l, n.sh.) hisoblang.
+Yechim (kalit):
+1. Reaksiya tenglamasi: C2H5OH + 3O2 -> 2CO2 + 3H2O
+2. Etil spirtining molyar massasi M(C2H5OH) = 46 g/mol.
+3. Modda miqdori: n(C2H5OH) = 9.2 g / 46 g/mol = 0.2 mol.
+4. Reaksiya tenglamasiga ko'ra, 1 mol spirt yonganda 2 mol CO2 hosil bo'ladi. Demak, n(CO2) = 2 * n(C2H5OH) = 2 * 0.2 = 0.4 mol.
+5. CO2 hajmi: V(CO2) = n * Vm = 0.4 mol * 22.4 l/mol = 8.96 l.
+Javob: 8.96 litr.
